@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevSpireTech | Next-Gen Enterprise Software Engineering & AI Solutions</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="DevSpireTech is a premier software engineering consultancy specializing in custom enterprise software, AI/ML integrations, cloud architecture, and cross-platform mobile solutions.">
+  <meta name="keywords" content="DevSpireTech, Software House Karachi, Enterprise Software, AI Solutions, Cloud Architecture, Mobile Development, Web Apps, IT Consultancy">
+  <meta name="author" content="DevSpireTech">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="DevSpireTech | Enterprise Software & AI Engineering">
+  <meta property="og:description" content="Transforming complex business challenges into resilient digital products.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="light-logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" id="favicon" type="image/png" href="light-logo-favicon.png">
+
+  <!-- Fonts & Icon Libraries -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Design System Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header / Navigation Bar
+       ========================================================================== -->
+  <header class="header">
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="#hero" class="logo-container">
+          <img id="brand-logo" src="light-logo.png" alt="DevSpireTech Logo" class="logo-img">
+        </a>
+
+        <nav class="nav-menu" id="nav-menu">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#tech-stack" class="nav-link">Tech Stack</a>
+          <a href="#portfolio" class="nav-link">Case Studies</a>
+          <a href="#process" class="nav-link">Our Process</a>
+          <a href="#testimonials" class="nav-link">Testimonials</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <!-- Theme Toggle Switch (Sun / Moon) -->
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+            <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <a href="#contact" class="btn btn-primary" style="padding: 0.65rem 1.4rem; font-size: 0.9rem;">
+            <span>Get in Touch</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         Hero Section
+         ========================================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-glow"></div>
+      <div class="hero-bg-glow-2"></div>
+      
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="badge">
+              <i class="fa-solid fa-bolt"></i> Enterprise Engineering & AI
+            </div>
+
+            <h1 class="hero-title">
+              Engineering <span class="teal-text">Digital Products</span> that Scale the Future.
+            </h1>
+
+            <p class="hero-description">
+              DevSpireTech empowers enterprise leaders and high-growth innovators with custom software development, AI integrations, cloud architecture, and top-tier dedicated engineering teams.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#contact" class="btn btn-primary">
+                <span>Start Your Project</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </a>
+
+              <a href="#portfolio" class="btn btn-secondary">
+                <span>View Case Studies</span>
+                <i class="fa-solid fa-layer-group"></i>
+              </a>
+            </div>
+
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <div class="metric-number" data-target="150" data-suffix="+">0</div>
+                <div class="metric-label">Projects Delivered</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-number" data-target="99.8" data-suffix="%">0</div>
+                <div class="metric-label">Client Satisfaction</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-number" data-target="50" data-suffix="+">0</div>
+                <div class="metric-label">Global Enterprise Clients</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="code-card">
+              <div class="code-card-header">
+                <div class="window-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="window-title">DevSpireTech.Architecture.cs</div>
+              </div>
+              <div class="code-body">
+                <div class="code-line">
+                  <span class="line-num">01</span>
+                  <span><span class="token-keyword">using</span> DevSpireTech.Core.AI;</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">02</span>
+                  <span><span class="token-keyword">using</span> DevSpireTech.Cloud.Scale;</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">03</span>
+                  <span></span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">04</span>
+                  <span><span class="token-keyword">public class</span> <span class="token-function">SolutionEngine</span></span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">05</span>
+                  <span>{</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">06</span>
+                  <span>&nbsp;&nbsp;<span class="token-keyword">public async Task</span> BuildEnterpriseApp()</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">07</span>
+                  <span>&nbsp;&nbsp;{</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">08</span>
+                  <span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="token-keyword">var</span> app = <span class="token-keyword">new</span> SystemBuilder()</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">09</span>
+                  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.WithCloudSecurity(<span class="token-string">"ISO27001"</span>)</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">10</span>
+                  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.WithAIOptimizations()</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">11</span>
+                  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.DeployZeroDowntime();</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">12</span>
+                  <span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="token-comment">// Scale seamlessly to 10M+ users</span></span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">13</span>
+                  <span>&nbsp;&nbsp;}</span>
+                </div>
+                <div class="code-line">
+                  <span class="line-num">14</span>
+                  <span>}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-badge">
+              <div class="badge-icon-wrap">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <div>
+                <div style="font-weight: 700; font-size: 0.95rem;">ISO & SOC2 Ready</div>
+                <div style="font-size: 0.8rem; color: var(--text-muted);">Enterprise Security Certified</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Client / Tech Trust Ticker Banner
+         ========================================================================== -->
+    <section class="partners-section">
+      <div class="container">
+        <div class="ticker-text">Trusted by Forward-Thinking Global Brands & Tech Pioneers</div>
+        <div class="partners-grid">
+          <div class="partner-item"><i class="fa-solid fa-cloud" style="color: var(--brand-teal);"></i> CLOUDFLOW</div>
+          <div class="partner-item"><i class="fa-solid fa-cube" style="color: var(--brand-teal);"></i> NEXUS SAAS</div>
+          <div class="partner-item"><i class="fa-solid fa-microchip" style="color: var(--brand-teal);"></i> INTELICON</div>
+          <div class="partner-item"><i class="fa-solid fa-vault" style="color: var(--brand-teal);"></i> FINTECH CORE</div>
+          <div class="partner-item"><i class="fa-solid fa-brain" style="color: var(--brand-teal);"></i> SYNAPSE AI</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         About Us & Value Proposition
+         ========================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge"><i class="fa-solid fa-building"></i> Who We Are</div>
+          <h2 class="section-title">Architects of High-Impact <span class="highlight">Software Solutions</span></h2>
+          <p class="section-subtitle">
+            Based in Karachi with a global client reach, DevSpireTech blends deep domain knowledge, battle-tested software engineering standards, and agile velocity to build digital products that lead industries.
+          </p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+          <div class="service-card" style="padding: 2rem;">
+            <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3 class="service-title">AI & ML Expertise</h3>
+            <p class="service-desc">Integration of predictive models, natural language understanding, and LLM automation into modern business workflows.</p>
+          </div>
+
+          <div class="service-card" style="padding: 2rem;">
+            <div class="service-icon"><i class="fa-solid fa-cubes-stacked"></i></div>
+            <h3 class="service-title">Scalable Architecture</h3>
+            <p class="service-desc">Microservices, modular monolithic systems, and serverless architectures designed to handle millions of transactions.</p>
+          </div>
+
+          <div class="service-card" style="padding: 2rem;">
+            <div class="service-icon"><i class="fa-solid fa-people-group"></i></div>
+            <h3 class="service-title">Top 1% Talent</h3>
+            <p class="service-desc">Our dedicated engineering squads integrate effortlessly into your existing organization, operating with high agility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Services & Competencies Section
+         ========================================================================== -->
+    <section class="section" id="services" style="background-color: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge"><i class="fa-solid fa-gears"></i> Core Capabilities</div>
+          <h2 class="section-title">End-to-End <span class="highlight">Engineering Services</span></h2>
+          <p class="section-subtitle">
+            From initial system architecture to continuous cloud optimization, we offer comprehensive services tailored to fuel your growth.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card" data-service-id="custom-software">
+            <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+            <h3 class="service-title">Custom Software Engineering</h3>
+            <p class="service-desc">Bespoke SaaS platforms, enterprise portals, and high-performance backend systems built for continuous availability.</p>
+            <div class="service-tags">
+              <span class="tag">.NET Core</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Microservices</span>
+              <span class="tag">Clean Code</span>
+            </div>
+            <div class="service-link">
+              <span>Learn Technical Details</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card" data-service-id="ai-ml">
+            <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3 class="service-title">AI & Machine Learning</h3>
+            <p class="service-desc">Custom LLM integration, enterprise RAG engines, automated document intelligence, and predictive analytics models.</p>
+            <div class="service-tags">
+              <span class="tag">Python</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">OpenAI API</span>
+            </div>
+            <div class="service-link">
+              <span>Learn Technical Details</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card" data-service-id="web-cloud">
+            <div class="service-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+            <h3 class="service-title">Web & Cloud Architecture</h3>
+            <p class="service-desc">Modern single-page applications, responsive progressive web apps, and resilient multi-cloud deployments.</p>
+            <div class="service-tags">
+              <span class="tag">React</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">AWS / Azure</span>
+              <span class="tag">Kubernetes</span>
+            </div>
+            <div class="service-link">
+              <span>Learn Technical Details</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card" data-service-id="mobile">
+            <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h3 class="service-title">Mobile App Development</h3>
+            <p class="service-desc">Native and cross-platform iOS & Android mobile applications engineered for fluid user interactions.</p>
+            <div class="service-tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">React Native</span>
+              <span class="tag">Swift</span>
+              <span class="tag">Kotlin</span>
+            </div>
+            <div class="service-link">
+              <span>Learn Technical Details</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card" data-service-id="ui-ux">
+            <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3 class="service-title">UI/UX & Product Design</h3>
+            <p class="service-desc">User-centric interface design, cohesive brand design systems, and rapid interactive prototyping.</p>
+            <div class="service-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">Design Systems</span>
+              <span class="tag">Wireframing</span>
+              <span class="tag">Usability Testing</span>
+            </div>
+            <div class="service-link">
+              <span>Learn Technical Details</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </div>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card" data-service-id="devops-qa">
+            <div class="service-icon"><i class="fa-solid fa-vial-circle-check"></i></div>
+            <h3 class="service-title">DevOps & Automated QA</h3>
+            <p class="service-desc">Continuous integration/deployment pipelines, automated E2E testing, security vulnerability scans, and observability.</p>
+            <div class="service-tags">
+              <span class="tag">Docker</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">Cypress</span>
+              <span class="tag">Terraform</span>
+            </div>
+            <div class="service-link">
+              <span>Learn Technical Details</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Interactive Technology Matrix
+         ========================================================================== -->
+    <section class="section" id="tech-stack">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge"><i class="fa-solid fa-microchip"></i> Technology Stack</div>
+          <h2 class="section-title">Powered by Modern <span class="highlight">Frameworks & Tools</span></h2>
+          <p class="section-subtitle">
+            We leverage industry-standard technologies to ensure high performance, security, and effortless maintainability.
+          </p>
+        </div>
+
+        <!-- Tech Matrix Filter Tabs -->
+        <div class="tech-tabs">
+          <button class="tab-btn active" data-category="all">All Stack</button>
+          <button class="tab-btn" data-category="frontend">Frontend</button>
+          <button class="tab-btn" data-category="backend">Backend</button>
+          <button class="tab-btn" data-category="mobile">Mobile</button>
+          <button class="tab-btn" data-category="ai">AI / ML</button>
+          <button class="tab-btn" data-category="cloud">Cloud & DevOps</button>
+        </div>
+
+        <div class="tech-grid" id="tech-grid">
+          <!-- Frontend -->
+          <div class="tech-card" data-category="frontend">
+            <div class="tech-icon"><i class="fa-brands fa-react"></i></div>
+            <div class="tech-name">React.js</div>
+            <div class="tech-level">Frontend Library</div>
+          </div>
+          <div class="tech-card" data-category="frontend">
+            <div class="tech-icon"><i class="fa-solid fa-N"></i></div>
+            <div class="tech-name">Next.js</div>
+            <div class="tech-level">SSR Framework</div>
+          </div>
+          <div class="tech-card" data-category="frontend">
+            <div class="tech-icon"><i class="fa-brands fa-vuejs"></i></div>
+            <div class="tech-name">Vue 3</div>
+            <div class="tech-level">Progressive UI</div>
+          </div>
+          <div class="tech-card" data-category="frontend">
+            <div class="tech-icon"><i class="fa-brands fa-js"></i></div>
+            <div class="tech-name">TypeScript</div>
+            <div class="tech-level">Typed JavaScript</div>
+          </div>
+
+          <!-- Backend -->
+          <div class="tech-card" data-category="backend">
+            <div class="tech-icon"><i class="fa-solid fa-code-branch"></i></div>
+            <div class="tech-name">C# / .NET 8</div>
+            <div class="tech-level">Enterprise Backend</div>
+          </div>
+          <div class="tech-card" data-category="backend">
+            <div class="tech-icon"><i class="fa-brands fa-node-js"></i></div>
+            <div class="tech-name">Node.js</div>
+            <div class="tech-level">Asynchronous API</div>
+          </div>
+          <div class="tech-card" data-category="backend">
+            <div class="tech-icon"><i class="fa-brands fa-python"></i></div>
+            <div class="tech-name">Python / FastAPI</div>
+            <div class="tech-level">AI & Microservices</div>
+          </div>
+          <div class="tech-card" data-category="backend">
+            <div class="tech-icon"><i class="fa-solid fa-database"></i></div>
+            <div class="tech-name">PostgreSQL</div>
+            <div class="tech-level">Relational Database</div>
+          </div>
+
+          <!-- Mobile -->
+          <div class="tech-card" data-category="mobile">
+            <div class="tech-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <div class="tech-name">Flutter</div>
+            <div class="tech-level">Cross-Platform UI</div>
+          </div>
+          <div class="tech-card" data-category="mobile">
+            <div class="tech-icon"><i class="fa-brands fa-react"></i></div>
+            <div class="tech-name">React Native</div>
+            <div class="tech-level">Mobile Apps</div>
+          </div>
+
+          <!-- AI / ML -->
+          <div class="tech-card" data-category="ai">
+            <div class="tech-icon"><i class="fa-solid fa-brain"></i></div>
+            <div class="tech-name">PyTorch / LLMs</div>
+            <div class="tech-level">Deep Learning</div>
+          </div>
+          <div class="tech-card" data-category="ai">
+            <div class="tech-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <div class="tech-name">LangChain / RAG</div>
+            <div class="tech-level">AI Knowledge Retrieval</div>
+          </div>
+
+          <!-- Cloud & DevOps -->
+          <div class="tech-card" data-category="cloud">
+            <div class="tech-icon"><i class="fa-brands fa-aws"></i></div>
+            <div class="tech-name">AWS Cloud</div>
+            <div class="tech-level">Infrastructure</div>
+          </div>
+          <div class="tech-card" data-category="cloud">
+            <div class="tech-icon"><i class="fa-brands fa-docker"></i></div>
+            <div class="tech-name">Docker</div>
+            <div class="tech-level">Containerization</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Portfolio / Case Studies
+         ========================================================================== -->
+    <section class="section" id="portfolio" style="background-color: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge"><i class="fa-solid fa-briefcase"></i> Case Studies</div>
+          <h2 class="section-title">Featured <span class="highlight">Client Successes</span></h2>
+          <p class="section-subtitle">
+            Explore how DevSpireTech has engineered high-throughput systems, SaaS platforms, and AI integrations for global clients.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="portfolio-filter">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="saas">SaaS Platforms</button>
+          <button class="filter-btn" data-filter="fintech">FinTech</button>
+          <button class="filter-btn" data-filter="ai">AI Solutions</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Case Study 1 -->
+          <div class="portfolio-card" data-category="fintech">
+            <div class="portfolio-img-wrap">
+              <div class="portfolio-overlay-badge">FinTech Platform</div>
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="FinTech Core Platform" class="portfolio-img">
+            </div>
+            <div class="portfolio-content">
+              <h3 class="portfolio-title">PayPulse: Next-Gen Payment Ledger</h3>
+              <p class="portfolio-desc">Engineered a real-time microservices transaction processing system with automated fraud detection rules.</p>
+              
+              <div class="portfolio-impact">
+                <div class="impact-stat">
+                  <span class="impact-val">10M+</span>
+                  <span class="impact-lbl">Daily Txns</span>
+                </div>
+                <div class="impact-stat">
+                  <span class="impact-val">99.999%</span>
+                  <span class="impact-lbl">Uptime SLA</span>
+                </div>
+                <div class="impact-stat">
+                  <span class="impact-val">45ms</span>
+                  <span class="impact-lbl">Avg Response</span>
+                </div>
+              </div>
+
+              <div class="service-tags">
+                <span class="tag">.NET Core</span>
+                <span class="tag">Kafka</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case Study 2 -->
+          <div class="portfolio-card" data-category="saas">
+            <div class="portfolio-img-wrap">
+              <div class="portfolio-overlay-badge">Enterprise SaaS</div>
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Enterprise Analytics Dashboard" class="portfolio-img">
+            </div>
+            <div class="portfolio-content">
+              <h3 class="portfolio-title">OmniData: Supply Chain Analytics</h3>
+              <p class="portfolio-desc">Built a multi-tenant cloud analytics suite giving logistics operators end-to-end inventory visibility.</p>
+              
+              <div class="portfolio-impact">
+                <div class="impact-stat">
+                  <span class="impact-val">300%</span>
+                  <span class="impact-lbl">Speed Boost</span>
+                </div>
+                <div class="impact-stat">
+                  <span class="impact-val">50k+</span>
+                  <span class="impact-lbl">Active Users</span>
+                </div>
+                <div class="impact-stat">
+                  <span class="impact-val">SOC2</span>
+                  <span class="impact-lbl">Compliant</span>
+                </div>
+              </div>
+
+              <div class="service-tags">
+                <span class="tag">React</span>
+                <span class="tag">Python</span>
+                <span class="tag">AWS Redshift</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case Study 3 -->
+          <div class="portfolio-card" data-category="ai">
+            <div class="portfolio-img-wrap">
+              <div class="portfolio-overlay-badge">AI Knowledge Engine</div>
+              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" alt="AI RAG Document Engine" class="portfolio-img">
+            </div>
+            <div class="portfolio-content">
+              <h3 class="portfolio-title">DocuMind: Enterprise RAG Chatbot</h3>
+              <p class="portfolio-desc">Custom LLM retrieval framework enabling legal and compliance teams to query millions of internal docs instantly.</p>
+              
+              <div class="portfolio-impact">
+                <div class="impact-stat">
+                  <span class="impact-val">85%</span>
+                  <span class="impact-lbl">Hours Saved</span>
+                </div>
+                <div class="impact-stat">
+                  <span class="impact-val">100%</span>
+                  <span class="impact-lbl">Data Privacy</span>
+                </div>
+                <div class="impact-stat">
+                  <span class="impact-val">&lt; 1s</span>
+                  <span class="impact-lbl">Query Latency</span>
+                </div>
+              </div>
+
+              <div class="service-tags">
+                <span class="tag">PyTorch</span>
+                <span class="tag">LangChain</span>
+                <span class="tag">Pinecone</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Our Process / Agile Delivery
+         ========================================================================== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge"><i class="fa-solid fa-diagram-project"></i> Methodology</div>
+          <h2 class="section-title">Our Proven <span class="highlight">Engineering Process</span></h2>
+          <p class="section-subtitle">
+            A transparent, 4-step delivery lifecycle engineered to minimize risk and accelerate time-to-market.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card">
+            <div class="process-num">01</div>
+            <h3 class="process-title">Discovery & Strategy</h3>
+            <p class="process-desc">Deep-dive technical workshop to define domain requirements, user personas, architecture blueprints, and security constraints.</p>
+          </div>
+
+          <div class="process-card">
+            <div class="process-num">02</div>
+            <h3 class="process-title">System Architecture</h3>
+            <p class="process-desc">Designing database schemas, API specs, cloud topology, and CI/CD pipelines prior to writing the first line of code.</p>
+          </div>
+
+          <div class="process-card">
+            <div class="process-num">03</div>
+            <h3 class="process-title">Agile Sprints</h3>
+            <p class="process-desc">2-week iterative development cycles with daily standups, code reviews, automated unit testing, and bi-weekly product demos.</p>
+          </div>
+
+          <div class="process-card">
+            <div class="process-num">04</div>
+            <h3 class="process-title">Deployment & Scale</h3>
+            <p class="process-desc">Zero-downtime production deployment backed by automated monitoring, SLA guarantees, and ongoing feature enhancements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Client Testimonials
+         ========================================================================== -->
+    <section class="section" id="testimonials" style="background-color: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge"><i class="fa-solid fa-star"></i> Client Testimonials</div>
+          <h2 class="section-title">What Tech Leaders Say <span class="highlight">About DevSpireTech</span></h2>
+          <p class="section-subtitle">
+            Hear from global CTOs and Founders who partnered with DevSpireTech to scale their engineering platforms.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-quote">"DevSpireTech built our core payment ledger microservice from scratch. Their team's code quality, architecture rigor, and adherence to security best practices were second to none."</p>
+            </div>
+            <div class="client-info">
+              <div class="client-avatar">AH</div>
+              <div>
+                <div class="client-name">Asad Hasan</div>
+                <div class="client-role">CTO, PayPulse Global</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-quote">"The AI RAG search engine engineered by DevSpireTech reduced our legal team's research time by 85%. They are true technical partners who deliver real business value."</p>
+            </div>
+            <div class="client-info">
+              <div class="client-avatar">EK</div>
+              <div>
+                <div class="client-name">Elena Kova</div>
+                <div class="client-role">VP of Product, DocuMind AI</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-quote">"DevSpireTech seamlessly integrated into our engineering organization. Their proactive communication and speed of execution made all the difference in meeting our launch deadline."</p>
+            </div>
+            <div class="client-info">
+              <div class="client-avatar">MS</div>
+              <div>
+                <div class="client-name">Muhammad Tariq</div>
+                <div class="client-role">Director of Software, OmniData</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Interactive Estimator & Contact Section
+         ========================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge"><i class="fa-solid fa-comments"></i> Start a Project</div>
+          <h2 class="section-title">Ready to Elevate Your <span class="highlight">Tech Stack?</span></h2>
+          <p class="section-subtitle">
+            Get an instant cost & timeline estimate, or leave us a message to schedule an engineering consultation with our core architects.
+          </p>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Left Info Column -->
+          <div class="contact-info-card">
+            <h3 class="info-title">Let's Build Something Extraordinary</h3>
+            <p class="info-desc">Our headquarters are in Karachi with global delivery capabilities across North America, Europe, and the Middle East.</p>
+
+            <div class="contact-detail-list">
+              <div class="detail-item">
+                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="detail-text">
+                  <h4>Headquarters Location</h4>
+                  <p>Tech Hub Sector, Shahrah-e-Faisal, Karachi, Pakistan</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="detail-text">
+                  <h4>Email Us Direct</h4>
+                  <p>contact@devspiretech.com / sales@devspiretech.com</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="detail-text">
+                  <h4>Phone Support</h4>
+                  <p>+92 (21) 3456-7890 / +1 (800) 555-SPIRE</p>
+                </div>
+              </div>
+            </div>
+
+            <div style="padding-top: 1.5rem; border-top: 1px solid var(--border-color);">
+              <h4 style="font-family: var(--font-heading); margin-bottom: 0.75rem;">Follow DevSpireTech</h4>
+              <div class="social-links">
+                <a href="#" class="btn-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="btn-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="btn-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Estimator & Form Column -->
+          <div class="estimator-box">
+            <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 1.5rem;">Interactive Scope Estimator</h3>
+            
+            <form id="quote-contact-form">
+              <div class="form-group">
+                <label class="form-label">Select Required Services:</label>
+                <div class="service-checkboxes">
+                  <div class="checkbox-btn selected" data-value="web">Web Application</div>
+                  <div class="checkbox-btn" data-value="mobile">Mobile App</div>
+                  <div class="checkbox-btn" data-value="ai">AI Integration</div>
+                  <div class="checkbox-btn" data-value="cloud">Cloud / DevOps</div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="project-scale">Project Scale & Complexity:</label>
+                <select id="project-scale" class="form-control">
+                  <option value="1">MVP / Startup Proof-of-Concept</option>
+                  <option value="1.8" selected>Medium-Scale Business Application</option>
+                  <option value="3.2">Enterprise Multi-Tenant System</option>
+                </select>
+              </div>
+
+              <!-- Realtime Estimate Indicator -->
+              <div style="background-color: var(--brand-teal-subtle); border: 1px solid var(--border-color-hover); border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 1.5rem; display: flex; justify-content: space-around; align-items: center;">
+                <div style="text-align: center;">
+                  <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Est. Investment</div>
+                  <div id="est-budget" style="font-family: var(--font-heading); font-weight: 800; font-size: 1.25rem; color: var(--brand-teal);">$8,100 - $10,935</div>
+                </div>
+                <div style="height: 30px; width: 1px; background-color: var(--border-color);"></div>
+                <div style="text-align: center;">
+                  <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Est. Delivery Time</div>
+                  <div id="est-time" style="font-family: var(--font-heading); font-weight: 800; font-size: 1.25rem; color: var(--text-primary);">4 - 7 Weeks</div>
+                </div>
+              </div>
+
+              <!-- Form Inputs -->
+              <div class="form-group">
+                <label class="form-label" for="full-name">Full Name *</label>
+                <input type="text" id="full-name" class="form-control" placeholder="e.g. Sarah Jenkins" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="work-email">Work Email *</label>
+                <input type="email" id="work-email" class="form-control" placeholder="sarah@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="message">Project Requirements / Brief</label>
+                <textarea id="message" class="form-control" rows="3" placeholder="Tell us about your project goals, technology preferences, and expected timeline..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.05rem; padding: 0.95rem;">
+                <span>Submit Proposal Request</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       Modal View for Technical Service Highlights
+       ========================================================================== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></div>
+      <h3 class="section-title" id="modal-title" style="font-size: 1.75rem; margin-bottom: 0.75rem;">Service Deep-Dive</h3>
+      <p id="modal-desc" style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1rem;"></p>
+      
+      <h4 style="font-family: var(--font-heading); margin-bottom: 1rem; font-size: 1.1rem; color: var(--brand-teal);">Technical Highlights & Specifications:</h4>
+      <ul id="modal-details-list"></ul>
+
+      <div style="margin-top: 2rem; display: flex; justify-content: flex-end;">
+        <a href="#contact" class="btn btn-primary" onclick="document.getElementById('modal-overlay').classList.remove('active')">
+          <span>Discuss This Service</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Footer Section
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="light-logo.png" alt="DevSpireTech Logo" class="logo-img" style="height: 38px; margin-bottom: 1rem;">
+          <p class="footer-desc">
+            DevSpireTech is a top-tier software house in Karachi delivering custom software solutions, AI integrations, and cloud engineering for global enterprises.
+          </p>
+          <div class="social-links">
+            <a href="#" class="btn-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="btn-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="btn-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Services</h4>
+          <div class="footer-links">
+            <a href="#services" class="footer-link">Custom Software</a>
+            <a href="#services" class="footer-link">AI & Machine Learning</a>
+            <a href="#services" class="footer-link">Web & Cloud Architecture</a>
+            <a href="#services" class="footer-link">Mobile Apps</a>
+            <a href="#services" class="footer-link">UI/UX Strategy</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Company</h4>
+          <div class="footer-links">
+            <a href="#about" class="footer-link">About Us</a>
+            <a href="#portfolio" class="footer-link">Case Studies</a>
+            <a href="#process" class="footer-link">Our Methodology</a>
+            <a href="#tech-stack" class="footer-link">Tech Matrix</a>
+            <a href="#contact" class="footer-link">Contact & Location</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Newsletter</h4>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1rem;">
+            Subscribe to our tech insights & enterprise software engineering trends.
+          </p>
+          <form onsubmit="event.preventDefault(); alert('Subscribed to DevSpireTech insights!');">
+            <input type="email" placeholder="Enter your email" class="form-control" style="margin-bottom: 0.75rem; font-size: 0.85rem;" required>
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.65rem; font-size: 0.85rem;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 DevSpireTech. All Rights Reserved. Empowering Enterprise Tech.</div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#" style="color: var(--text-muted);">Privacy Policy</a>
+          <a href="#" style="color: var(--text-muted);">Terms of Service</a>
+          <a href="#" style="color: var(--text-muted);">Security</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
