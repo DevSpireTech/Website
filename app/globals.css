@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Netlify Signature Light Theme */
+  :root {
+    --background: 0 0% 100%;                  /* #FFFFFF */
+    --foreground: 215 28% 17%;                 /* #1E293B */
+    --card: 210 40% 98%;                       /* #F8FAFC */
+    --card-foreground: 215 28% 17%;            /* #1E293B */
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 17%;
+    
+    /* Netlify Primary Teal Cyan (#00AD9F) */
+    --primary: 174 100% 34%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 210 40% 96.1%;                /* #F1F5F9 */
+    --secondary-foreground: 215 28% 17%;
+    --muted: 214 32% 93%;                      /* #E2E8F0 */
+    --muted-foreground: 215 16% 47%;           /* #64748B */
+    
+    /* Netlify Soft Teal Glow Accent */
+    --accent: 174 80% 95%;                     /* #E6F7F5 */
+    --accent-foreground: 174 100% 25%;         /* #006B62 */
+    
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214 32% 91%;                     /* #E2E8F0 */
+    --input: 214 32% 91%;
+    --ring: 174 100% 34%;
+    --radius: 0.75rem;
+  }
+
+  /* Netlify Signature Dark Theme */
+  .dark {
+    --background: 215 35% 6%;                  /* #090D12 - Netlify Midnight Deep Dark */
+    --foreground: 210 40% 98%;                 /* #F8FAFC */
+    --card: 216 28% 10%;                       /* #111722 - Netlify Deep Card Surface */
+    --card-foreground: 210 40% 98%;
+    --popover: 216 28% 10%;
+    --popover-foreground: 210 40% 98%;
+    
+    /* Netlify Electric Vibrant Cyan (#05BDC4 / #20C997) */
+    --primary: 174 100% 42%;
+    --primary-foreground: 200 50% 8%;          /* #06141A */
+    
+    --secondary: 215 25% 14%;                  /* #1A2332 */
+    --secondary-foreground: 210 40% 98%;
+    --muted: 215 25% 15%;                      /* #1C2636 */
+    --muted-foreground: 215 20% 65%;           /* #94A3B8 */
+    
+    /* Dark Mode Teal Highlight Accent */
+    --accent: 174 40% 14%;                     /* #0B2B28 */
+    --accent-foreground: 174 100% 45%;
+    
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 215 25% 18%;                     /* #223247 - Netlify Border */
+    --input: 215 25% 18%;
+    --ring: 174 100% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground transition-colors duration-300 antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Custom Netlify Teal Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}
