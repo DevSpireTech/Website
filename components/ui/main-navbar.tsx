@@ -2,10 +2,9 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { Home, Briefcase, Sparkles, ShieldCheck, FileText, Menu, X } from 'lucide-react';
+import { Home, Briefcase, Sparkles, ShieldCheck, Mail, Menu, X } from 'lucide-react';
 import { NavBar } from '@/components/ui/tubelight-navbar';
 import { Logo, ThemeToggle } from '@/components/ui/hero-section-9';
-import { Button } from '@/components/ui/button';
 
 export function MainNavbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
@@ -13,9 +12,9 @@ export function MainNavbar() {
   const navItems = [
     { name: 'Home', url: '/', icon: Home },
     { name: 'Services', url: '/#services', icon: Briefcase },
-    { name: 'Capabilities', url: '/#capabilities', icon: Sparkles },
+    { name: 'Process', url: '/#process', icon: Sparkles },
     { name: 'Why Us', url: '/#why-us', icon: ShieldCheck },
-    { name: 'Careers', url: '/careers', icon: FileText },
+    { name: 'Contact', url: '/#contact', icon: Mail },
   ];
 
   return (
@@ -33,15 +32,9 @@ export function MainNavbar() {
             <NavBar items={navItems} />
           </div>
 
-          {/* 3. RIGHT: THEME TOGGLE & CTA */}
+          {/* 3. RIGHT: THEME TOGGLE */}
           <div className="flex items-center gap-3 shrink-0">
             <ThemeToggle />
-            
-            <Button asChild size="sm" className="hidden sm:inline-flex font-semibold shadow-md shadow-primary/20">
-              <a href="/#contact">
-                <span>Get Started</span>
-              </a>
-            </Button>
 
             {/* Mobile Hamburger Toggle */}
             <button
@@ -73,14 +66,6 @@ export function MainNavbar() {
                   </Link>
                 );
               })}
-            </div>
-            
-            <div className="pt-2 border-t border-border/30">
-              <Button asChild size="sm" className="w-full justify-center">
-                <a href="/#contact" onClick={() => setMobileMenuOpen(false)}>
-                  Get Started
-                </a>
-              </Button>
             </div>
           </div>
         )}

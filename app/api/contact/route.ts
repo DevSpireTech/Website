@@ -15,7 +15,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const TARGET_EMAIL = 'muhammadfurqannasir8@gmail.com';
+    const TARGET_EMAIL = 'contact@devspiretech.com';
 
     // Send email using Formspree / Web3Forms fallback endpoint
     const formspreeResponse = await fetch('https://formspree.io/f/xbjnvqyb', {
@@ -66,7 +66,7 @@ ${message}
 
     return NextResponse.json({
       success: true,
-      message: 'Thank you! Your message has been sent successfully to muhammadfurqannasir8@gmail.com. We will get back to you within 24 hours.',
+      message: 'Thank you! Your message has been sent successfully to contact@devspiretech.com. We will get back to you within 24 hours.',
     });
   } catch (error) {
     console.error('Contact API Error:', error);

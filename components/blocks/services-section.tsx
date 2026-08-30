@@ -4,7 +4,7 @@ import * as React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Sparkles, ArrowRight, Code2, Globe, Smartphone, Database, Cpu, Layout, CheckCircle2, Layers } from 'lucide-react';
 import SocialCards, { CardItem } from '@/components/ui/card-fan-carousel';
-import { Button } from '@/components/ui/button';
+import { ButtonWithIcon } from '@/components/ui/button-with-icon';
 
 interface ServiceDetail extends CardItem {
   id: string;
@@ -247,12 +247,15 @@ export function ServicesSection() {
                     </div>
                   </div>
 
-                  <Button asChild size="sm" className="font-semibold text-xs h-8 px-4 gap-1.5 shadow-sm shadow-primary/20">
-                    <a href="#contact">
-                      <span>Explore Service</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </a>
-                  </Button>
+                  <ButtonWithIcon
+                    onClick={() => {
+                      const el = document.getElementById('contact');
+                      if (el) el.scrollIntoView({ behavior: 'smooth' });
+                      else window.location.href = '#contact';
+                    }}
+                  >
+                    Explore Service
+                  </ButtonWithIcon>
                 </div>
 
               </div>

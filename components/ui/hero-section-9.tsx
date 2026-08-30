@@ -6,18 +6,14 @@ import { motion, useScroll, useTransform, useSpring } from "framer-motion"
 import { cn } from '@/lib/utils'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
+import { ButtonWithIcon } from '@/components/ui/button-with-icon'
 import { useTheme } from 'next-themes'
-import { Menu, X, Sun, Moon } from 'lucide-react'
-
-const menuItems = [
-    { name: 'Services', href: '/#services' },
-    { name: 'Careers', href: '/careers' },
-    { name: 'Features', href: '#' },
-    { name: 'About', href: '#' },
-]
+import { Menu, X, Sun, Moon, ArrowUpRight, Calendar } from 'lucide-react'
+import { TypewriterEffect } from '@/components/ui/typewriter-effect'
+import { DemoCallModal } from '@/components/ui/demo-call-modal'
 
 export const HeroSection = () => {
-    const [menuState, setMenuState] = React.useState(false)
+    const [isDemoModalOpen, setIsDemoModalOpen] = React.useState(false)
     const containerRef = useRef<HTMLDivElement>(null)
 
     const { scrollYProgress } = useScroll({
@@ -38,6 +34,12 @@ export const HeroSection = () => {
     const opacity = useTransform(smoothProgress, [0, 0.4], [0.85, 1])
     const y = useTransform(smoothProgress, [0, 1], [30, 0])
 
+    const typewriterWords = [
+        "Scalable Web Apps",
+        "AI & Automation",
+        "Custom Software"
+    ];
+
     return (
         <div className="relative overflow-hidden bg-background text-foreground pt-16">
             <main>
@@ -50,32 +52,38 @@ export const HeroSection = () => {
                 </div>
 
                 <section className="overflow-hidden">
-                    <div className="relative mx-auto max-w-5xl px-6 pt-16 pb-8 lg:pt-20 lg:pb-10">
-                        <div className="relative z-10 mx-auto max-w-2xl text-center">
-                            <h1 className="text-balance text-4xl font-bold tracking-tight text-foreground md:text-5xl lg:text-6xl">
-                                Modern Software testing reimagined
+                    <div className="relative mx-auto max-w-5xl px-6 pt-12 pb-8 lg:pt-16 lg:pb-10">
+                        <div className="relative z-10 mx-auto max-w-3xl text-center">
+
+                            {/* TYPEWRITER HEADLINE */}
+                            <h1 className="text-balance text-4xl font-extrabold tracking-tight text-foreground md:text-5xl lg:text-6xl min-h-[120px] md:min-h-[140px] flex flex-col items-center justify-center">
+                                <span>Engineering</span>
+                                <TypewriterEffect words={typewriterWords} className="mt-1" />
+                                <span>for Business Scale</span>
                             </h1>
-                            <p className="mx-auto my-6 max-w-2xl text-base text-muted-foreground sm:text-lg md:text-xl">
-                                Officiis laudantium excepturi ducimus rerum dignissimos, and tempora nam vitae, excepturi ducimus iste provident dolores.
+
+                            <p className="mx-auto my-6 max-w-2xl text-base text-muted-foreground sm:text-lg md:text-xl leading-relaxed">
+                                DevSpireTech builds high-throughput software systems, custom web applications, and digital solutions engineered for rapid business growth.
                             </p>
 
-                            <div className="flex items-center justify-center gap-4">
-                                <Button
-                                    asChild
-                                    size="lg"
-                                    className="px-8 shadow-lg shadow-primary/20">
-                                    <Link href="#">
-                                        <span>Start Building</span>
-                                    </Link>
-                                </Button>
-                                <Button
-                                    asChild
+                            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+                                <ButtonWithIcon
+                                    onClick={() => {
+                                        const el = document.getElementById('contact');
+                                        if (el) el.scrollIntoView({ behavior: 'smooth' });
+                                        else window.location.href = '#contact';
+                                    }}
+                                >
+                                    Start Building
+                                </ButtonWithIcon>
+
+                                <ButtonWithIcon
                                     variant="outline"
-                                    size="lg">
-                                    <Link href="#">
-                                        <span>Book a Demo</span>
-                                    </Link>
-                                </Button>
+                                    icon={<Calendar size={16} />}
+                                    onClick={() => setIsDemoModalOpen(true)}
+                                >
+                                    Book a Demo
+                                </ButtonWithIcon>
                             </div>
                         </div>
                     </div>
@@ -83,7 +91,7 @@ export const HeroSection = () => {
                     {/* Scroll Straightening 3D Card Container */}
                     <div
                         ref={containerRef}
-                        className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-10 lg:-mt-14 pb-20 [perspective:1400px]">
+                        className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 -mt-4 sm:-mt-6 lg:-mt-8 pb-20 [perspective:1400px]">
                         <motion.div
                             style={{
                                 rotateX,
@@ -118,7 +126,7 @@ export const HeroSection = () => {
                 <section className="border-t border-border/60 bg-muted/20 relative z-10 py-16">
                     <div className="m-auto max-w-5xl px-6">
                         <h2 className="text-center text-sm font-semibold tracking-wider text-muted-foreground uppercase">
-                            Your favorite companies are our partners
+                            Technologies & Platforms We Excel In
                         </h2>
                         <div className="mx-auto mt-12 flex max-w-4xl flex-wrap items-center justify-center gap-x-12 gap-y-8 sm:gap-x-16 sm:gap-y-10 text-muted-foreground/70">
                             {partners.map((partner, idx) => (
@@ -131,6 +139,12 @@ export const HeroSection = () => {
                     </div>
                 </section>
             </main>
+
+            {/* DEMO CALL MODAL */}
+            <DemoCallModal
+                isOpen={isDemoModalOpen}
+                onClose={() => setIsDemoModalOpen(false)}
+            />
         </div>
     )
 }
@@ -185,12 +199,12 @@ export const Logo = ({ className }: { className?: string }) => {
             <img
                 src="/dark-logo.png"
                 alt="DevSpire Logo"
-                className="h-8 w-auto block dark:hidden"
+                className="h-12 w-auto block dark:hidden"
             />
             <img
                 src="/light-logo.png"
                 alt="DevSpire Logo"
-                className="h-8 w-auto hidden dark:block"
+                className="h-12 w-auto hidden dark:block"
             />
         </div>
     )

@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { MainNavbar } from "@/components/ui/main-navbar"
+import { ThemeHotkeyListener } from "@/components/ui/theme-hotkey-listener"
 
 export const metadata: Metadata = {
   title: "DevSpire - Modern Software Engineering & Testing",
@@ -27,9 +28,9 @@ export default function RootLayout({
         >
           <MainNavbar />
           {children}
+          <ThemeHotkeyListener />
         </ThemeProvider>
       </body>
     </html>
   )
 }
-
